@@ -641,486 +641,6 @@ const DEFAULT_PROJECTS = [
     "image": "assets/ind-34.jpg"
   },
   {
-    "id": "nor-1",
-    "title": "Ambiente Interior Nórdico Escandinavo #1",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-1.jpg"
-  },
-  {
-    "id": "nor-2",
-    "title": "Ambiente Interior Nórdico Escandinavo #2",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-2.jpg"
-  },
-  {
-    "id": "nor-3",
-    "title": "Ambiente Interior Nórdico Escandinavo #3",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-3.jpg"
-  },
-  {
-    "id": "nor-4",
-    "title": "Ambiente Interior Nórdico Escandinavo #4",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-4.jpg"
-  },
-  {
-    "id": "nor-5",
-    "title": "Ambiente Interior Nórdico Escandinavo #5",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-5.jpg"
-  },
-  {
-    "id": "nor-6",
-    "title": "Ambiente Interior Nórdico Escandinavo #6",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-6.jpg"
-  },
-  {
-    "id": "nor-7",
-    "title": "Ambiente Interior Nórdico Escandinavo #7",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-7.jpg"
-  },
-  {
-    "id": "nor-8",
-    "title": "Ambiente Interior Nórdico Escandinavo #8",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-8.jpg"
-  },
-  {
-    "id": "nor-9",
-    "title": "Ambiente Interior Nórdico Escandinavo #9",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-9.jpg"
-  },
-  {
-    "id": "nor-10",
-    "title": "Ambiente Interior Nórdico Escandinavo #10",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-10.jpg"
-  },
-  {
-    "id": "nor-11",
-    "title": "Ambiente Interior Nórdico Escandinavo #11",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-11.jpg"
-  },
-  {
-    "id": "nor-12",
-    "title": "Ambiente Interior Nórdico Escandinavo #12",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-12.jpg"
-  },
-  {
-    "id": "nor-13",
-    "title": "Ambiente Interior Nórdico Escandinavo #13",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-13.jpg"
-  },
-  {
-    "id": "nor-14",
-    "title": "Ambiente Interior Nórdico Escandinavo #14",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-14.jpg"
-  },
-  {
-    "id": "nor-15",
-    "title": "Ambiente Interior Nórdico Escandinavo #15",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-15.jpg"
-  },
-  {
-    "id": "nor-16",
-    "title": "Ambiente Interior Nórdico Escandinavo #16",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-16.jpg"
-  },
-  {
-    "id": "nor-17",
-    "title": "Ambiente Interior Nórdico Escandinavo #17",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-17.jpg"
-  },
-  {
-    "id": "nor-18",
-    "title": "Ambiente Interior Nórdico Escandinavo #18",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-18.jpg"
-  },
-  {
-    "id": "nor-19",
-    "title": "Ambiente Interior Nórdico Escandinavo #19",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-19.jpg"
-  },
-  {
-    "id": "nor-20",
-    "title": "Ambiente Interior Nórdico Escandinavo #20",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-20.jpg"
-  },
-  {
-    "id": "nor-21",
-    "title": "Ambiente Interior Nórdico Escandinavo #21",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-21.jpg"
-  },
-  {
-    "id": "nor-22",
-    "title": "Ambiente Interior Nórdico Escandinavo #22",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-22.jpg"
-  },
-  {
-    "id": "nor-23",
-    "title": "Ambiente Interior Nórdico Escandinavo #23",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-23.jpg"
-  },
-  {
-    "id": "nor-24",
-    "title": "Ambiente Interior Nórdico Escandinavo #24",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-24.jpg"
-  },
-  {
-    "id": "nor-25",
-    "title": "Ambiente Interior Nórdico Escandinavo #25",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-25.jpg"
-  },
-  {
-    "id": "nor-26",
-    "title": "Ambiente Interior Nórdico Escandinavo #26",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-26.jpg"
-  },
-  {
-    "id": "nor-27",
-    "title": "Ambiente Interior Nórdico Escandinavo #27",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-27.jpg"
-  },
-  {
-    "id": "nor-28",
-    "title": "Ambiente Interior Nórdico Escandinavo #28",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-28.jpg"
-  },
-  {
-    "id": "nor-29",
-    "title": "Ambiente Interior Nórdico Escandinavo #29",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-29.jpg"
-  },
-  {
-    "id": "nor-30",
-    "title": "Ambiente Interior Nórdico Escandinavo #30",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-30.jpg"
-  },
-  {
-    "id": "nor-31",
-    "title": "Ambiente Interior Nórdico Escandinavo #31",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-31.jpg"
-  },
-  {
-    "id": "nor-32",
-    "title": "Ambiente Interior Nórdico Escandinavo #32",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-32.jpg"
-  },
-  {
-    "id": "nor-33",
-    "title": "Ambiente Interior Nórdico Escandinavo #33",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-33.jpg"
-  },
-  {
-    "id": "nor-34",
-    "title": "Ambiente Interior Nórdico Escandinavo #34",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-34.jpg"
-  },
-  {
-    "id": "nor-35",
-    "title": "Ambiente Interior Nórdico Escandinavo #35",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-35.jpg"
-  },
-  {
-    "id": "nor-36",
-    "title": "Ambiente Interior Nórdico Escandinavo #36",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-36.jpg"
-  },
-  {
-    "id": "nor-37",
-    "title": "Ambiente Interior Nórdico Escandinavo #37",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-37.jpg"
-  },
-  {
-    "id": "nor-38",
-    "title": "Ambiente Interior Nórdico Escandinavo #38",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-38.jpg"
-  },
-  {
-    "id": "nor-39",
-    "title": "Ambiente Interior Nórdico Escandinavo #39",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-39.jpg"
-  },
-  {
-    "id": "nor-40",
-    "title": "Ambiente Interior Nórdico Escandinavo #40",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-40.jpg"
-  },
-  {
-    "id": "nor-41",
-    "title": "Ambiente Interior Nórdico Escandinavo #41",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-41.jpg"
-  },
-  {
-    "id": "nor-42",
-    "title": "Ambiente Interior Nórdico Escandinavo #42",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-42.jpg"
-  },
-  {
-    "id": "nor-43",
-    "title": "Ambiente Interior Nórdico Escandinavo #43",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-43.jpg"
-  },
-  {
-    "id": "nor-44",
-    "title": "Ambiente Interior Nórdico Escandinavo #44",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-44.jpg"
-  },
-  {
-    "id": "nor-45",
-    "title": "Ambiente Interior Nórdico Escandinavo #45",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-45.jpg"
-  },
-  {
-    "id": "nor-46",
-    "title": "Ambiente Interior Nórdico Escandinavo #46",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-46.jpg"
-  },
-  {
-    "id": "nor-47",
-    "title": "Ambiente Interior Nórdico Escandinavo #47",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-47.jpg"
-  },
-  {
-    "id": "nor-48",
-    "title": "Ambiente Interior Nórdico Escandinavo #48",
-    "category": "nordico",
-    "categoryLabel": "Drywall nórdico escandinavo",
-    "location": "Ciudad Ojeda, Zulia",
-    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
-    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
-    "image": "assets/nor-48.jpg"
-  },
-  {
     "id": "nor-49",
     "title": "Ambiente Interior Nórdico Escandinavo #49",
     "category": "nordico",
@@ -1632,14 +1152,495 @@ const DEFAULT_PROJECTS = [
   },
   {
     "id": "nor-100",
-    "title": "Ambiente Interior Nórdico Escandinavo #100",
+    "title": "Ambiente Interior Nórdico Escandinavo#100",
     "category": "nordico",
     "categoryLabel": "Drywall nórdico escandinavo",
     "location": "Ciudad Ojeda, Zulia",
     "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
     "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
     "image": "assets/nor-100.jpg"
-  }
+  },
+  {
+    "id": "nor-1",
+    "title": "Ambiente Interior Nórdico Escandinavo #1",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-1.jpg"
+  },
+  {
+    "id": "nor-2",
+    "title": "Ambiente Interior Nórdico Escandinavo #2",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-2.jpg"
+  },
+  {
+    "id": "nor-3",
+    "title": "Ambiente Interior Nórdico Escandinavo #3",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-3.jpg"
+  },
+  {
+    "id": "nor-4",
+    "title": "Ambiente Interior Nórdico Escandinavo #4",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-4.jpg"
+  },
+  {
+    "id": "nor-5",
+    "title": "Ambiente Interior Nórdico Escandinavo #5",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-5.jpg"
+  },
+  {
+    "id": "nor-6",
+    "title": "Ambiente Interior Nórdico Escandinavo #6",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-6.jpg"
+  },
+  {
+    "id": "nor-7",
+    "title": "Ambiente Interior Nórdico Escandinavo #7",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-7.jpg"
+  },
+  {
+    "id": "nor-8",
+    "title": "Ambiente Interior Nórdico Escandinavo #8",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-8.jpg"
+  },
+  {
+    "id": "nor-9",
+    "title": "Ambiente Interior Nórdico Escandinavo #9",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-9.jpg"
+  },
+  {
+    "id": "nor-10",
+    "title": "Ambiente Interior Nórdico Escandinavo #10",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-10.jpg"
+  },
+  {
+    "id": "nor-11",
+    "title": "Ambiente Interior Nórdico Escandinavo #11",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-11.jpg"
+  },
+  {
+    "id": "nor-12",
+    "title": "Ambiente Interior Nórdico Escandinavo #12",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-12.jpg"
+  },
+  {
+    "id": "nor-13",
+    "title": "Ambiente Interior Nórdico Escandinavo #13",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-13.jpg"
+  },
+  {
+    "id": "nor-14",
+    "title": "Ambiente Interior Nórdico Escandinavo #14",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-14.jpg"
+  },
+  {
+    "id": "nor-15",
+    "title": "Ambiente Interior Nórdico Escandinavo #15",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-15.jpg"
+  },
+  {
+    "id": "nor-16",
+    "title": "Ambiente Interior Nórdico Escandinavo #16",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-16.jpg"
+  },
+  {
+    "id": "nor-17",
+    "title": "Ambiente Interior Nórdico Escandinavo #17",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-17.jpg"
+  },
+  {
+    "id": "nor-18",
+    "title": "Ambiente Interior Nórdico Escandinavo #18",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-18.jpg"
+  },
+  {
+    "id": "nor-19",
+    "title": "Ambiente Interior Nórdico Escandinavo #19",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-19.jpg"
+  },
+  {
+    "id": "nor-20",
+    "title": "Ambiente Interior Nórdico Escandinavo #20",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-20.jpg"
+  },
+  {
+    "id": "nor-21",
+    "title": "Ambiente Interior Nórdico Escandinavo #21",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-21.jpg"
+  },
+  {
+    "id": "nor-22",
+    "title": "Ambiente Interior Nórdico Escandinavo #22",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-22.jpg"
+  },
+  {
+    "id": "nor-23",
+    "title": "Ambiente Interior Nórdico Escandinavo #23",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-23.jpg"
+  },
+  {
+    "id": "nor-24",
+    "title": "Ambiente Interior Nórdico Escandinavo #24",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-24.jpg"
+  },
+  {
+    "id": "nor-25",
+    "title": "Ambiente Interior Nórdico Escandinavo #25",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-25.jpg"
+  },
+  {
+    "id": "nor-26",
+    "title": "Ambiente Interior Nórdico Escandinavo #26",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-26.jpg"
+  },
+  {
+    "id": "nor-27",
+    "title": "Ambiente Interior Nórdico Escandinavo #27",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-27.jpg"
+  },
+  {
+    "id": "nor-28",
+    "title": "Ambiente Interior Nórdico Escandinavo #28",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-28.jpg"
+  },
+  {
+    "id": "nor-29",
+    "title": "Ambiente Interior Nórdico Escandinavo #29",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-29.jpg"
+  },
+  {
+    "id": "nor-30",
+    "title": "Ambiente Interior Nórdico Escandinavo #30",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-30.jpg"
+  },
+  {
+    "id": "nor-31",
+    "title": "Ambiente Interior Nórdico Escandinavo #31",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-31.jpg"
+  },
+  {
+    "id": "nor-32",
+    "title": "Ambiente Interior Nórdico Escandinavo #32",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-32.jpg"
+  },
+  {
+    "id": "nor-33",
+    "title": "Ambiente Interior Nórdico Escandinavo #33",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-33.jpg"
+  },
+  {
+    "id": "nor-34",
+    "title": "Ambiente Interior Nórdico Escandinavo #34",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-34.jpg"
+  },
+  {
+    "id": "nor-35",
+    "title": "Ambiente Interior Nórdico Escandinavo #35",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-35.jpg"
+  },
+  {
+    "id": "nor-36",
+    "title": "Ambiente Interior Nórdico Escandinavo #36",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-36.jpg"
+  },
+  {
+    "id": "nor-37",
+    "title": "Ambiente Interior Nórdico Escandinavo #37",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-37.jpg"
+  },
+  {
+    "id": "nor-38",
+    "title": "Ambiente Interior Nórdico Escandinavo #38",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-38.jpg"
+  },
+  {
+    "id": "nor-39",
+    "title": "Ambiente Interior Nórdico Escandinavo #39",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-39.jpg"
+  },
+  {
+    "id": "nor-40",
+    "title": "Ambiente Interior Nórdico Escandinavo #40",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-40.jpg"
+  },
+  {
+    "id": "nor-41",
+    "title": "Ambiente Interior Nórdico Escandinavo #41",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-41.jpg"
+  },
+  {
+    "id": "nor-42",
+    "title": "Ambiente Interior Nórdico Escandinavo #42",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-42.jpg"
+  },
+  {
+    "id": "nor-43",
+    "title": "Ambiente Interior Nórdico Escandinavo #43",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-43.jpg"
+  },
+  {
+    "id": "nor-44",
+    "title": "Ambiente Interior Nórdico Escandinavo #44",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-44.jpg"
+  },
+  {
+    "id": "nor-45",
+    "title": "Ambiente Interior Nórdico Escandinavo #45",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-45.jpg"
+  },
+  {
+    "id": "nor-46",
+    "title": "Ambiente Interior Nórdico Escandinavo #46",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-46.jpg"
+  },
+  {
+    "id": "nor-47",
+    "title": "Ambiente Interior Nórdico Escandinavo #47",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-47.jpg"
+  },
+  {
+    "id": "nor-48",
+    "title": "Ambiente Interior Nórdico Escandinavo #48",
+    "category": "nordico",
+    "categoryLabel": "Drywall nórdico escandinavo",
+    "location": "Ciudad Ojeda, Zulia",
+    "specs": "Placa de yeso • Tonos claros y calidez escandinava • Iluminación funcional",
+    "description": "Diseño interior en drywall de inspiración nórdica escandinava con ambientes luminosos, líneas limpias y acabado prolijo.",
+    "image": "assets/nor-48.jpg"
+  },
+  
 ];
 
 const DEFAULT_VIDEOS = [
